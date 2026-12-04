@@ -447,7 +447,7 @@ Could not find rule: Unrestrained Power (Ascendant Rogue Psyker only)</comment>
         <categoryLink targetId="4f85-eb33-30c9-8f51" primary="true" id="3785-63c7-41af-b149" name="HQ"/>
       </categoryLinks>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="17"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-5"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="model" name="Mounted Militia Bodyguard" id="a049-5cbb-450f-80d9" page="204" publicationId="f505-5fc8-ee53-1cec">
@@ -468,9 +468,16 @@ Could not find rule: Unrestrained Power (Ascendant Rogue Psyker only)</comment>
               </characteristics>
             </profile>
           </profiles>
+          <modifiers>
+            <modifier type="decrement" field="1c7c-dcbd-450e-9e80" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="a114-9c8d-413e-84c2" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="40a8-191d-425d-b79f"/>
-            <constraint type="max" value="14" field="selections" scope="parent" shared="true" id="1c7c-dcbd-450e-9e80"/>
+            <constraint type="max" value="15" field="selections" scope="parent" shared="true" id="1c7c-dcbd-450e-9e80"/>
           </constraints>
           <entryLinks>
             <entryLink name="Close Combat Weapon" hidden="false" type="selectionEntry" targetId="19ab-4d64-f6a7-9f81" id="7673-53ac-4600-b3e2">
@@ -740,9 +747,16 @@ Could not find wargear in For every five models in the unit, one Mounted Militia
               </characteristics>
             </profile>
           </profiles>
+          <modifiers>
+            <modifier type="increment" field="9c38-2e32-4405-8135" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6a24-687b-4ecb-b380"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c38-2e32-4405-8135"/>
+            <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="9c38-2e32-4405-8135"/>
           </constraints>
           <entryLinks>
             <entryLink name="Frag Grenades" hidden="false" type="selectionEntry" targetId="4fd8-9e1f-ae28-3004" id="1ef4-de62-4a4a-b776">
@@ -947,6 +961,9 @@ Could not find wargear Militia Cavalry Mount
               </constraints>
             </selectionEntry>
           </selectionEntries>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="22"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
