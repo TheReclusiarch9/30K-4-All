@@ -5669,8 +5669,34 @@ Could not find wargear in Any model in the unit may exchange their Two Phosphor 
               </constraints>
             </entryLink>
           </entryLinks>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Preysight Cogitators" hidden="false" id="92e5-c9b4-542d-c715" publicationId="f856-58d6-ef02-7d3e" page="106">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="564d-d43c-bd30-1eff"/>
+              </constraints>
+              <profiles>
+                <profile name="Preysight Cogitators" hidden="false" id="9caf-7f25-7e09-f3c6" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="f856-58d6-ef02-7d3e" page="106">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A model equipped with Preysight Cogitators gains the Scout and Precision Shots (5+) Special Rules.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Scout" hidden="false" type="rule" targetId="aacf-9a7e-982d-b793" id="77af-56d5-bf82-ab9a"/>
+                <infoLink name="Precision Shots (X)" hidden="false" type="rule" targetId="4b71-81ee-31f4-fa09" id="b282-902c-0438-811a">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Precision Shots (5+)"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3cfd-671f-41a2-8e76"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d353-fb2e-d4b9-2724"/>
           </constraints>
           <comment>!BSC Errors from 20240406-1603
 Could not find wargear Preysight Cogitators
