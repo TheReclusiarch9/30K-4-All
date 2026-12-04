@@ -8495,6 +8495,24 @@ Could not find wargear Hull (Front) Twin-Linked Heavy Flamer
 Could not find wargear Hull (Front) Twin-Linked Mauler Bolt Cannon
 	 Checked under Hull (Front) Twin-Linked Mauler Bolt Cannon</comment>
             </selectionEntryGroup>
+            <selectionEntryGroup name="An Oppressor Siege Tank may take up to two of the following (Void Shields):" hidden="false" id="8cb7-9d09-81c4-e168" publicationId="f856-58d6-ef02-7d3e" page="66">
+              <constraints>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="fe0e-ec18-68d8-2f55" includeChildSelections="false"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Void Shield (1)" hidden="false" id="c517-199a-3f75-ea0d" publicationId="f856-58d6-ef02-7d3e" page="66">
+                  <constraints>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="e5d5-b1bc-34c0-7bec" includeChildSelections="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Void Shields" hidden="false" type="rule" targetId="c503-f5b8-3da0-16e6" id="d770-7f2e-a47b-5547"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
             <selectionEntryGroup name="An Oppressor Siege Tank may take up to two of the following:" id="e196-677d-468e-b36f">
               <entryLinks>
                 <entryLink name="Twin-Linked Bolter" hidden="false" type="selectionEntry" targetId="e31a-fd70-35c7-8bed" id="6a9c-38c9-43c0-adbf">
