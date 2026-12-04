@@ -7667,6 +7667,54 @@ Could not find wargear Khaine&apos;s Destrier
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="acc4-44b2-cc91-e6f7"/>
               </constraints>
             </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Khaine&apos;s Destrier" hidden="false" id="bbda-0caa-7342-6308" publicationId="a368-64f0-10c7-c49d" page="93">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="33dc-bdc6-b099-116b"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6acf-eece-a5f9-1c62"/>
+              </constraints>
+              <profiles>
+                <profile name="Khaine&apos;s Destrier" hidden="false" id="8277-4256-8243-751c" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="a368-64f0-10c7-c49d" page="93">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Khaine’s Destrier is a jetbike of unique and exquisite make. Drastanta gains the following benefits from Khaine’s Destrier:
+• Two Master-Crafted Shuriken Cannons
+• Drastanta may choose to move up to their unmodified Initiative Characteristic at the start of the Controlling Player’s Charge Sub-Phase. If they choose to do, they may not declare a Charge.
+• Drastanta may join units that include models with the Cavalry Unit Type despite the usual restrictions, and any rules that target the Cavalry Unit Type are considered to affect Drastanta as if they had that Unit Type.
+• Drastanta also counts as having the Cavalry Unit Type in addition to their other Unit Types.
+• The Firing Protocols (3), Hammer of Wrath (2), and Deep Strike Special Rules.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Firing Protocols (X)" hidden="false" type="rule" targetId="32a3-f599-5c92-2945" id="db46-c6b6-a963-20e3">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Firing Protocols (3)"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Hammer of Wrath (X)" hidden="false" type="rule" targetId="aec0-c3aa-1e4e-1779" id="a788-a878-4495-46bd">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hammer of Wrath (2)"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Deep Strike" hidden="false" type="rule" targetId="f1e1-986f-c783-ca9e" id="f69f-25f7-0368-1c30"/>
+              </infoLinks>
+              <entryLinks>
+                <entryLink name="Shuriken Cannon" hidden="false" type="selectionEntry" targetId="9082-9db1-424a-8360" id="46bd-7a84-400b-ed4c">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Two Master-Crafted Shuriken Cannons"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8fb4-3167-9f47-a99f"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a979-b60b-4ade-4f0c"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Master-crafted" hidden="false" type="rule" targetId="6de0-55b0-bf21-48b9" id="f607-c6bb-f2ff-02b2"/>
+                  </infoLinks>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntry>
       </selectionEntries>
