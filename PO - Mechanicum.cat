@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="true" id="4f40-72d0-2942-778b" name="[Ingenium] Mechanicum" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="7" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="true" id="4f40-72d0-2942-778b" name="[Ingenium] Mechanicum" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="8" battleScribeVersion="2.03" type="catalogue">
   <sharedSelectionEntries>
     <selectionEntry name="Magos Prime" type="unit" id="9a5a-a411-463d-b98a" page="6" publicationId="f856-58d6-ef02-7d3e">
       <categoryLinks>
@@ -14,6 +14,23 @@
         <selectionEntry type="model" name="Magos Prime" id="532b-365f-4f86-b671" page="6" publicationId="f856-58d6-ef02-7d3e">
           <profiles>
             <profile id="11c4-6706-440c-a302" name="Magos Prime" typeId="4bb2-cb95-e6c8-5a21">
+              <modifiers>
+                <modifier type="set" field="cc42-7ed5-7092-5c84" value="5">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="parent" shared="true" childId="38c9-bee0-4bd9-d5df" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="f111-2ce5-dd12-d6b0" value="3">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="parent" shared="true" childId="38c9-bee0-4bd9-d5df" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="57ee-1126-32a9-5672" value="4">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="parent" shared="true" childId="742d-a196-f79d-ece5" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic typeId="893e-2d76-8f04-44e5" name="Move">6</characteristic>
                 <characteristic typeId="cc42-7ed5-7092-5c84" name="WS">4</characteristic>
@@ -412,6 +429,23 @@ Each Lesser Techno-arcana upgrade grants the model a number of additional Specia
         <selectionEntry type="model" name="Magos Prime on Abeyant" id="3f26-1660-4266-896f" page="8" publicationId="f856-58d6-ef02-7d3e">
           <profiles>
             <profile id="4b14-b959-4c9a-9232" name="Magos Prime on Abeyant" typeId="4bb2-cb95-e6c8-5a21">
+              <modifiers>
+                <modifier type="set" field="cc42-7ed5-7092-5c84" value="5">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="parent" shared="true" childId="38c9-bee0-4bd9-d5df" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="f111-2ce5-dd12-d6b0" value="3">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="parent" shared="true" childId="38c9-bee0-4bd9-d5df" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="57ee-1126-32a9-5672" value="4">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="parent" shared="true" childId="742d-a196-f79d-ece5" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic typeId="893e-2d76-8f04-44e5" name="Move">6</characteristic>
                 <characteristic typeId="cc42-7ed5-7092-5c84" name="WS">4</characteristic>
@@ -8998,6 +9032,25 @@ In addition, a model with this special rule increases their Weapon Skill Charact
       <constraints>
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="ef9b-d809-f2cb-41f8" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
+      <entryLinks>
+        <entryLink id="48f1-537d-cabd-be56" name="Prehensile Dataspike" hidden="false" collective="false" import="true" targetId="dc95-1744-94e2-2c52" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="95e7-f131-ccb3-7156" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="13f6-d43e-516c-0b77" type="max"/>
+          </constraints>
+        </entryLink>
+        <entryLink id="0d37-dad5-011f-be61" name="Exchange a Power Weapon for a Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="name" value="Paragon Blade (replaces a Power Weapon)"/>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c6b9-c6f8-c9c3-0880" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Order of Lesser Techno-Arcana: Myrmidae" hidden="false" id="742d-a196-f79d-ece5" publicationId="f856-58d6-ef02-7d3e" page="85">
       <rules>
