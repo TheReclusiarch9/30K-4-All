@@ -8245,6 +8245,27 @@ Once fired, a Deathstrike Missile may not be fired again for the remainder of th
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0082-18b1-4642-ac05"/>
           </constraints>
           <entryLinks>
+            <entryLink name="Centreline (Front) Mounted Twin-Linked Autocannon" hidden="false" type="selectionEntry" targetId="56b3-de09-9fea-deb6" id="f0c6-40f2-7e7f-eb0c">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline (Front) Mounted Twin-Linked Autocannon"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7bed-21a8-3b49-7789"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1ee2-a1f9-63fa-6143"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Twin-linked" hidden="false" type="rule" targetId="8542-ee9d-e2fa-52fe" id="a36b-bc42-3084-d280"/>
+              </infoLinks>
+            </entryLink>
+            <entryLink name="Centreline (Rear) Mounted Twin-Linked Heavy Bolter" hidden="false" type="selectionEntry" targetId="d03c-9f7e-84fa-d6e8" id="8af2-4bcd-8bd2-26cc">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline (Rear) Mounted Twin-Linked Heavy Bolter"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3a9c-0a4a-4e9b-521a"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="19b5-e181-751c-1052"/>
+              </constraints>
+            </entryLink>
             <entryLink name="Twin-Linked Heavy Bolter" hidden="false" type="selectionEntry" targetId="d03c-9f7e-84fa-d6e8" id="a393-4f5d-4cbe-b1a8">
               <modifiers>
                 <modifier type="set" field="name" value="Turret Mounted Twin-Linked Heavy Bolter"/>
