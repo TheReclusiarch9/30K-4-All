@@ -3353,6 +3353,8 @@
       <categoryLinks>
         <categoryLink id="fc46-c635-0f46-c05b" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="64ab-e4d5-6f67-ba28" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="8264-763d-8fa1-c4e3" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+        <categoryLink id="8ab1-c2fb-f8fa-afc8" name="Line Sub-type:" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>

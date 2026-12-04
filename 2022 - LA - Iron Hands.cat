@@ -3297,6 +3297,8 @@
       <categoryLinks>
         <categoryLink id="945f-3ae9-4653-e3aa" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="2de0-c033-3bc1-85fe" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="3396-9398-073d-59f3" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+        <categoryLink id="bf97-623d-b860-42f9" name="Line Sub-type:" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="a5a2-dceb-ef67-aa59" name="Medusan Immortal Squad" hidden="true" collective="false" import="false" targetId="f9e4-0da2-5049-df81" type="selectionEntry">

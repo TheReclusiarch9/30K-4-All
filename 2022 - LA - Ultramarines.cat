@@ -3212,6 +3212,8 @@
       <categoryLinks>
         <categoryLink id="5412-8035-5510-5613" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e0f2-9bd2-f471-5b98" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="54b2-5a38-281b-071b" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+        <categoryLink id="f538-c404-be80-531c" name="Line Sub-type:" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="fadf-d455-a316-87e8" name="Nemesis Destroyer Squad" hidden="true" collective="false" import="false" targetId="32d1-29a6-9023-142c" type="selectionEntry">
