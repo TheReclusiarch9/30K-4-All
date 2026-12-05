@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="66e4-4610-1d0e-3c25" name="Horus Heresy (Panoptica)" revision="2023" battleScribeVersion="2.03" authorName="Panoptica Development Team (Imported by LeonisAstra)" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" type="gameSystem">
+<gameSystem id="66e4-4610-1d0e-3c25" name="Horus Heresy (Panoptica)" revision="2024" battleScribeVersion="2.03" authorName="Panoptica Development Team (Imported by LeonisAstra)" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" type="gameSystem">
   <publications>
     <publication id="3780-2e0c-1c08-df47" name="Campaigns of the Age of Darkness - The Martian Civil War" shortName="CotAoD - MCW"/>
     <publication id="e2a4-ac85-1bef-22f5" name="Github" shortName="LeonisAstra/horus-heresy-panoptica" publisherUrl="https://github.com/LeonisAstra/horus-heresy-panoptica/"/>
@@ -2779,7 +2779,15 @@ If a Skimmer is Immobilised or Wrecked, its base is removed, if possible. If thi
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
+                <modifier type="set" field="e374-629f-65f9-6f85" value="0">
+                  <conditions>
+                    <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="b457-07fe-69f1-ac47" type="greaterThan"/>
+                  </conditions>
+                </modifier>
               </modifiers>
+              <constraints>
+                <constraint field="selections" scope="roster" value="1000" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="e374-629f-65f9-6f85" type="max"/>
+              </constraints>
             </entryLink>
             <entryLink id="1f79-9f2e-2e6b-074b" name="Traitor" hidden="false" collective="false" import="true" targetId="f9c0-0c5a-3e24-58c7" type="selectionEntry">
               <modifiers>
@@ -2803,9 +2811,18 @@ If a Skimmer is Immobilised or Wrecked, its base is removed, if possible. If thi
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
+                <modifier type="set" field="c23a-7d45-c1bc-baae" value="0">
+                  <conditions>
+                    <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="b457-07fe-69f1-ac47" type="greaterThan"/>
+                  </conditions>
+                </modifier>
               </modifiers>
+              <constraints>
+                <constraint field="selections" scope="roster" value="1000" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="c23a-7d45-c1bc-baae" type="max"/>
+              </constraints>
             </entryLink>
             <entryLink import="true" name="Beholden to None" hidden="true" id="ca61-ace9-f76b-16c5" type="selectionEntry" targetId="956a-36dc-217e-63b1"/>
+            <entryLink id="6343-8265-3c5b-1555" name="Xenos" hidden="false" collective="false" import="true" targetId="b457-07fe-69f1-ac47" type="selectionEntry"/>
           </entryLinks>
           <modifiers>
             <modifier type="set" value="ca61-ace9-f76b-16c5" field="defaultSelectionEntryId">
@@ -12530,6 +12547,34 @@ Invulnerable saves granted by a combat shield or boarding shield do not stack wi
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry id="b457-07fe-69f1-ac47" name="Xenos" publicationId="a368-64f0-10c7-c49d" page="7" hidden="true" collective="false" import="true" type="upgrade">
+      <comment>Liber Antiquia v1.6 p.7: Aeldari armies (Asuryani, Saedath) may set their Allegiance as Xenos. Loyalist and Traitor selections in the same roster show an error.</comment>
+      <modifiers>
+        <modifier type="set" field="hidden" value="false">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d899-0621-4c1e-9a7b" type="greaterThan"/>
+                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="19aa-08b7-786c-b6b9" type="greaterThan"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e04f-9da8-681c-83b6" type="max"/>
+      </constraints>
+      <rules>
+        <rule id="de9f-6fef-988e-a49c" name="Xenos Allegiance" publicationId="a368-64f0-10c7-c49d" page="7" hidden="false">
+          <description>Unlike other Factions in the Age of Darkness, Eldar Sub-factions of any kind may choose to be Loyalist or Traitor - the whims of the Eldar are hard to fathom - or, they may choose to be truly neutral, and set their Allegiance Level as &apos;Xenos&apos;. An Aeldari Army of any Sub-Faction which chooses to use the Xenos Allegiance may not contain any detachments which are not an Aeldari Sub-faction.
+
+In addition, if the Xenos Allegiance is selected, you may choose to have both your Primary and Allied Detachments contain different Aeldari Sub-factions; if any other Allegiance is selected, this is not permitted. You may not choose to have both a Primary and Allied Detachment of the same Aeldari Sub-faction.</description>
+        </rule>
+      </rules>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Beholden to None" hidden="true" id="956a-36dc-217e-63b1">
       <modifiers>

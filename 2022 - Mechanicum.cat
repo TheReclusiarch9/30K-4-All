@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="eb19-d768-b767-c84b" name="Mechanicum" revision="2046" battleScribeVersion="2.03" library="false" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" type="catalogue" publicationId="3886-76e5-438f-159f">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="eb19-d768-b767-c84b" name="Mechanicum" revision="2047" battleScribeVersion="2.03" library="false" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" type="catalogue" publicationId="3886-76e5-438f-159f">
   <entryLinks>
     <entryLink id="74a2-d058-1bb1-ba0d" name="Magos Prime" hidden="false" collective="false" import="false" targetId="9a5a-a411-463d-b98a" type="selectionEntry">
       <categoryLinks>
@@ -339,6 +339,7 @@
       <categoryLinks>
         <categoryLink id="07b2-13a9-20c7-0366" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
         <categoryLink id="f416-61ee-8121-735a" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+        <categoryLink id="94e0-dfb2-69d5-2f26" name="Line Sub-type:" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="0ea5-cafc-b3a9-5430" name="Decimator" hidden="true" collective="false" import="true" targetId="b1a5-42a-a6ee-2223" type="selectionEntry">

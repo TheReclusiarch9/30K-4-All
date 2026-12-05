@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="faad-692f-723b-fbb4" name="[Antiquia] Asuryani" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="3" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="faad-692f-723b-fbb4" name="[Antiquia] Asuryani" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="4" battleScribeVersion="2.03" type="catalogue">
   <sharedSelectionEntries>
     <selectionEntry id="d899-0621-4c1e-9a7b" name="Asuryani" hidden="false" collective="false" import="true" type="upgrade">
       <comment>Army faction marker. The Crusade and Allied charts expect two Allegiance selections: Loyalist/Traitor plus the army's faction.</comment>
@@ -4682,13 +4682,13 @@ Could not find rule: Holo-Fields</comment>
       <comment>!BSC Errors from 20240406-1603
 Could not find rule: Strafing Run</comment>
     </selectionEntry>
-    <selectionEntry name="Vaul’S Wrath Support Battery" type="unit" id="3cf4-0740-4ca0-bfe3" page="68" publicationId="a368-64f0-10c7-c49d">
+    <selectionEntry name="Vaul’s Wrath Support Battery" type="unit" id="3cf4-0740-4ca0-bfe3" page="68" publicationId="a368-64f0-10c7-c49d">
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="d7e1-e5ae-4c0b-b677"/>
         <categoryLink targetId="7031-469a-1aeb-eab0" primary="true" id="71c3-00d3-46e1-a822" name="Heavy Support"/>
       </categoryLinks>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-50"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="model" name="Guardian Crew" id="000a-523b-4eae-a298" page="68" publicationId="a368-64f0-10c7-c49d">
@@ -4709,9 +4709,21 @@ Could not find rule: Strafing Run</comment>
               </characteristics>
             </profile>
           </profiles>
+          <modifiers>
+            <modifier type="increment" field="f989-a42e-4cae-afc7" value="2">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="d78a-53bf-4ea8-bc95" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="increment" field="dd38-ceb4-44a3-b68d" value="2">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="d78a-53bf-4ea8-bc95" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
-            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="f989-a42e-4cae-afc7"/>
-            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="dd38-ceb4-44a3-b68d"/>
+            <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="f989-a42e-4cae-afc7"/>
+            <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="dd38-ceb4-44a3-b68d"/>
           </constraints>
           <entryLinks>
             <entryLink name="Mesh Armour" hidden="false" type="selectionEntry" targetId="d45f-9066-4615-9336" id="ad3b-a590-43ce-9c51">
@@ -4739,7 +4751,7 @@ Could not find rule: Strafing Run</comment>
             <categoryLink targetId="9231-183c-b97b-63f9" id="43f3-3776-4944-8550" name="Heavy" primary="false"/>
           </categoryLinks>
           <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="model" name="Support Weapon" id="d78a-53bf-4ea8-bc95" page="68" publicationId="a368-64f0-10c7-c49d">
@@ -4762,7 +4774,7 @@ Could not find rule: Strafing Run</comment>
           </profiles>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3414-6cc4-4a94-bdd9"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="65de-4177-46c1-85ef"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="65de-4177-46c1-85ef"/>
           </constraints>
           <selectionEntryGroups>
             <selectionEntryGroup name="Every Support Weapon in the unit may exchange its Shadow Weaver for one of the following (all Support Weapons in the unit must take the same upgrade):" id="8f45-0b97-4536-830f">
@@ -4803,6 +4815,9 @@ Could not find rule: Strafing Run</comment>
           <infoLinks>
             <infoLink name="Relentless" hidden="false" type="rule" targetId="7adf-ac9a-5035-522d" id="b32f-cd3a-3def-21d6"/>
           </infoLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -7651,6 +7666,54 @@ Could not find wargear Khaine&apos;s Destrier
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="42f8-c93b-551f-3a75"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="acc4-44b2-cc91-e6f7"/>
               </constraints>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Khaine&apos;s Destrier" hidden="false" id="bbda-0caa-7342-6308" publicationId="a368-64f0-10c7-c49d" page="93">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="33dc-bdc6-b099-116b"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6acf-eece-a5f9-1c62"/>
+              </constraints>
+              <profiles>
+                <profile name="Khaine&apos;s Destrier" hidden="false" id="8277-4256-8243-751c" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item" publicationId="a368-64f0-10c7-c49d" page="93">
+                  <characteristics>
+                    <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Khaine’s Destrier is a jetbike of unique and exquisite make. Drastanta gains the following benefits from Khaine’s Destrier:
+• Two Master-Crafted Shuriken Cannons
+• Drastanta may choose to move up to their unmodified Initiative Characteristic at the start of the Controlling Player’s Charge Sub-Phase. If they choose to do, they may not declare a Charge.
+• Drastanta may join units that include models with the Cavalry Unit Type despite the usual restrictions, and any rules that target the Cavalry Unit Type are considered to affect Drastanta as if they had that Unit Type.
+• Drastanta also counts as having the Cavalry Unit Type in addition to their other Unit Types.
+• The Firing Protocols (3), Hammer of Wrath (2), and Deep Strike Special Rules.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Firing Protocols (X)" hidden="false" type="rule" targetId="32a3-f599-5c92-2945" id="db46-c6b6-a963-20e3">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Firing Protocols (3)"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Hammer of Wrath (X)" hidden="false" type="rule" targetId="aec0-c3aa-1e4e-1779" id="a788-a878-4495-46bd">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hammer of Wrath (2)"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Deep Strike" hidden="false" type="rule" targetId="f1e1-986f-c783-ca9e" id="f69f-25f7-0368-1c30"/>
+              </infoLinks>
+              <entryLinks>
+                <entryLink name="Shuriken Cannon" hidden="false" type="selectionEntry" targetId="9082-9db1-424a-8360" id="46bd-7a84-400b-ed4c">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Two Master-Crafted Shuriken Cannons"/>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8fb4-3167-9f47-a99f"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a979-b60b-4ade-4f0c"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Master-crafted" hidden="false" type="rule" targetId="6de0-55b0-bf21-48b9" id="f607-c6bb-f2ff-02b2"/>
+                  </infoLinks>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntry>

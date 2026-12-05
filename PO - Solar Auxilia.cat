@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="true" id="e960-66e8-21db-ebb4" name="[Imperatus] Solar Auxilia" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="3" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="true" id="e960-66e8-21db-ebb4" name="[Imperatus] Solar Auxilia" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="4" battleScribeVersion="2.03" type="catalogue">
   <sharedSelectionEntries>
     <selectionEntry name="Lord Marshal Ireton Masade" type="unit" id="bbfc-3ecc-4d10-b3de" page="130" publicationId="892-6266-f55f-1b9d">
       <categoryLinks>
@@ -8148,6 +8148,14 @@ Could not find wargear Vortex Warhead
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6816-bdb2-5b19-673d"/>
                   </constraints>
                 </entryLink>
+                <entryLink name="Tactical Nuclear Warhead" hidden="false" type="selectionEntry" targetId="5dd2-8867-f36b-9b1b" id="fbb3-1872-0300-3495">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="75"/>
+                  </costs>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6250-cfa5-bc01-8208"/>
+                  </constraints>
+                </entryLink>
                 <entryLink name="Vortex Warhead" hidden="false" type="selectionEntry" targetId="e013-1161-fcd3-c2f2" id="36f3-a89f-6994-ce15">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
@@ -8237,6 +8245,27 @@ Once fired, a Deathstrike Missile may not be fired again for the remainder of th
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0082-18b1-4642-ac05"/>
           </constraints>
           <entryLinks>
+            <entryLink name="Centreline (Front) Mounted Twin-Linked Autocannon" hidden="false" type="selectionEntry" targetId="56b3-de09-9fea-deb6" id="f0c6-40f2-7e7f-eb0c">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline (Front) Mounted Twin-Linked Autocannon"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7bed-21a8-3b49-7789"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1ee2-a1f9-63fa-6143"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Twin-linked" hidden="false" type="rule" targetId="8542-ee9d-e2fa-52fe" id="a36b-bc42-3084-d280"/>
+              </infoLinks>
+            </entryLink>
+            <entryLink name="Centreline (Rear) Mounted Twin-Linked Heavy Bolter" hidden="false" type="selectionEntry" targetId="d03c-9f7e-84fa-d6e8" id="8af2-4bcd-8bd2-26cc">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline (Rear) Mounted Twin-Linked Heavy Bolter"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3a9c-0a4a-4e9b-521a"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="19b5-e181-751c-1052"/>
+              </constraints>
+            </entryLink>
             <entryLink name="Twin-Linked Heavy Bolter" hidden="false" type="selectionEntry" targetId="d03c-9f7e-84fa-d6e8" id="a393-4f5d-4cbe-b1a8">
               <modifiers>
                 <modifier type="set" field="name" value="Turret Mounted Twin-Linked Heavy Bolter"/>
@@ -8640,6 +8669,26 @@ Could not find wargear in The Auxilia Marauder Destroyer may exchange its eight 
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Tactical Nuclear Warhead" hidden="false" id="5dd2-8867-f36b-9b1b" publicationId="892-6266-f55f-1b9d" page="298">
+      <comment>Weapon profile from Liber Imperatus v1.2 p.298. Strength and AP are written per blast zone (inner/middle/outer), as in the book.</comment>
+      <profiles>
+        <profile id="17c1-86e2-6950-30b2" name="Deathstrike Missile - Tactical Nuclear Warhead" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">14/10/6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1/2/3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Apocalyptic Mega-Blast, Eye of the Storm, Impact Flash, Seismic Shock, Ignores Cover</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Eye of the Storm" hidden="false" type="rule" targetId="c8d1-3794-4ffc-8b3d" id="d32d-e740-e2b5-aee2"/>
+        <infoLink name="Impact Flash" hidden="false" type="rule" targetId="aff3-a166-441a-88c2" id="52ad-8a46-80e7-d640"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

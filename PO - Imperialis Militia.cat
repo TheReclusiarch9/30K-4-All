@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="true" id="fe6-832a-e16c-408e" name="[Imperatus] Militia" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="2" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="true" id="fe6-832a-e16c-408e" name="[Imperatus] Militia" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="3" battleScribeVersion="2.03" type="catalogue">
   <sharedSelectionEntries>
     <selectionEntry name="Imperialis Militia Astropath" type="unit" id="515c-288b-4eb7-a839" page="202" publicationId="f505-5fc8-ee53-1cec">
       <categoryLinks>
@@ -447,7 +447,7 @@ Could not find rule: Unrestrained Power (Ascendant Rogue Psyker only)</comment>
         <categoryLink targetId="4f85-eb33-30c9-8f51" primary="true" id="3785-63c7-41af-b149" name="HQ"/>
       </categoryLinks>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="17"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-5"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="model" name="Mounted Militia Bodyguard" id="a049-5cbb-450f-80d9" page="204" publicationId="f505-5fc8-ee53-1cec">
@@ -468,9 +468,16 @@ Could not find rule: Unrestrained Power (Ascendant Rogue Psyker only)</comment>
               </characteristics>
             </profile>
           </profiles>
+          <modifiers>
+            <modifier type="decrement" field="1c7c-dcbd-450e-9e80" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="a114-9c8d-413e-84c2" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="40a8-191d-425d-b79f"/>
-            <constraint type="max" value="14" field="selections" scope="parent" shared="true" id="1c7c-dcbd-450e-9e80"/>
+            <constraint type="max" value="15" field="selections" scope="parent" shared="true" id="1c7c-dcbd-450e-9e80"/>
           </constraints>
           <entryLinks>
             <entryLink name="Close Combat Weapon" hidden="false" type="selectionEntry" targetId="19ab-4d64-f6a7-9f81" id="7673-53ac-4600-b3e2">
@@ -740,9 +747,16 @@ Could not find wargear in For every five models in the unit, one Mounted Militia
               </characteristics>
             </profile>
           </profiles>
+          <modifiers>
+            <modifier type="increment" field="9c38-2e32-4405-8135" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6a24-687b-4ecb-b380"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c38-2e32-4405-8135"/>
+            <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="9c38-2e32-4405-8135"/>
           </constraints>
           <entryLinks>
             <entryLink name="Frag Grenades" hidden="false" type="selectionEntry" targetId="4fd8-9e1f-ae28-3004" id="1ef4-de62-4a4a-b776">
@@ -947,6 +961,9 @@ Could not find wargear Militia Cavalry Mount
               </constraints>
             </selectionEntry>
           </selectionEntries>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="22"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -8944,6 +8961,27 @@ Could not find wargear in Any Militia Ironcrawler may replace any of its Pintle 
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0777-177f-4e45-bcdb"/>
           </constraints>
           <entryLinks>
+            <entryLink name="Centreline (Front) Mounted Twin-Linked Autocannon" hidden="false" type="selectionEntry" targetId="56b3-de09-9fea-deb6" id="430b-acd5-77de-5cbd">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline (Front) Mounted Twin-Linked Autocannon"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6799-5719-ee05-8441"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="034f-6bc8-ca07-3bbd"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Twin-linked" hidden="false" type="rule" targetId="8542-ee9d-e2fa-52fe" id="44b5-1045-549a-59df"/>
+              </infoLinks>
+            </entryLink>
+            <entryLink name="Centreline (Rear) Mounted Twin-Linked Heavy Bolter" hidden="false" type="selectionEntry" targetId="d03c-9f7e-84fa-d6e8" id="c671-fa90-5b59-c742">
+              <modifiers>
+                <modifier type="set" field="name" value="Centreline (Rear) Mounted Twin-Linked Heavy Bolter"/>
+              </modifiers>
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7b8a-7a57-6062-c969"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="745e-e5b6-a397-c0b1"/>
+              </constraints>
+            </entryLink>
             <entryLink name="Twin-Linked Heavy Bolter" hidden="false" type="selectionEntry" targetId="d03c-9f7e-84fa-d6e8" id="f3a0-e4c8-4a70-bf8b">
               <modifiers>
                 <modifier type="set" field="name" value="Turret Mounted Twin-Linked Heavy Bolter"/>
