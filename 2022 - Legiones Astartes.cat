@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="25e4-c9e5-8165-1337" name="Legions Astartes" revision="2216" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BSData/horus-heresy" library="true" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="25e4-c9e5-8165-1337" name="Legions Astartes" revision="2217" battleScribeVersion="2.03" authorName="Various" authorUrl="https://github.com/BSData/horus-heresy" library="true" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="0594-a9b0-6f10-090e" name="Legion Javelin Squadron update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/hd7WOnm2lKCHkskG.pdf"/>
     <publication id="acdb-27b7-6b7e-932f" name="Legion Mastodon update" publisher="Warhammer Community Downloads" publicationDate="May 2023" publisherUrl="https://www.warhammer-community.com/wp-content/uploads/2023/05/AopGHpxowuowkwJw.pdf"/>
@@ -740,6 +740,13 @@ Additional rules are given to units based on Legion and Unit.</description>
         <selectionEntry type="model" name="Legion Saturnine Centurion" id="5695-24a2-4914-b66f" page="8" publicationId="3970-79bb-bdc6-9599">
           <profiles>
             <profile id="9c1e-497f-4800-b876" name="Legion Saturnine Centurion" typeId="4bb2-cb95-e6c8-5a21">
+              <modifiers>
+                <modifier type="append" field="ddd7-6f5c-a939-b69e" value="(Psyker)">
+                  <conditions>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic typeId="893e-2d76-8f04-44e5" name="Move">5</characteristic>
                 <characteristic typeId="cc42-7ed5-7092-5c84" name="WS">5</characteristic>
@@ -1042,6 +1049,72 @@ Additional rules are given to units based on Legion and Unit.</description>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
+              <entryLinks>
+                <entryLink id="d25e-7178-022b-52a0" name="Achea Force Sword" hidden="true" collective="false" import="true" targetId="3cf4-3b3b-2188-6bd4" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1328-10e6-3b5c-9c52" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7237-8d86-ffe3-9acd" name="Achea Force Axe" hidden="true" collective="false" import="true" targetId="d27f-9247-2c27-4450" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="21e6-e543-4ff5-617b" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="2f04-257c-3ef1-c4ee" name="Achea Force Maul" hidden="true" collective="false" import="true" targetId="126d-534d-dcb0-e931" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0648-518e-5354-3abe" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="88de-fb48-29c1-ea32" name="Achea Force Stave" hidden="true" collective="false" import="true" targetId="5366-0273-de1d-040f" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8650-baa0-59cd-8bc6" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="5735-5f27-4e1b-2a3b" name="Disruption Fist (may exchange for):" hidden="false" collective="false" import="true" defaultSelectionEntryId="4b87-c306-fc68-6511">
               <constraints>
@@ -1321,6 +1394,33 @@ Additional rules are given to units based on Legion and Unit.</description>
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="0c46-aac8-e8c5-52ae" name="0) Legion-specific Upgrades" hidden="false" collective="false" import="true">
+              <comment>Thousand Sons psychic options, same as the Legion Praetor/Centurion (Evan's ruling 2026-12-16)</comment>
+              <entryLinks>
+                <entryLink id="7ecf-8259-6330-2a48" name="Prosperine Arcana:" hidden="true" collective="false" import="true" targetId="e6a0-3ea2-f7ca-411f" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="68c1-982c-e649-0b31" name="Cult Arcana Discipline" hidden="true" collective="false" import="true" targetId="d25a-f9ee-4a45-916e" type="selectionEntry"/>
+                <entryLink id="c9ad-b876-299f-d54f" name="Psychic Disciplines" hidden="true" collective="false" import="true" targetId="d632-a8aa-19f1-8e72" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="d25a-f9ee-4a45-916e" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -69056,6 +69156,72 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
                   </costs>
                 </selectionEntry>
               </selectionEntries>
+              <entryLinks>
+                <entryLink id="1edb-6345-e8c7-51fa" name="Achea Force Sword" hidden="true" collective="false" import="true" targetId="3cf4-3b3b-2188-6bd4" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="edef-5dca-9985-888f" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6f3d-a7b0-ba34-964c" name="Achea Force Axe" hidden="true" collective="false" import="true" targetId="d27f-9247-2c27-4450" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9206-c465-f987-6313" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="5aec-7674-e169-a2a1" name="Achea Force Maul" hidden="true" collective="false" import="true" targetId="126d-534d-dcb0-e931" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="67f5-88aa-6aed-4c88" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="5577-ef3c-a1c2-802a" name="Achea Force Stave" hidden="true" collective="false" import="true" targetId="5366-0273-de1d-040f" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="60c4-8ee4-53de-8c2d" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="9e94-1dd6-15ec-4301" name="Disruption Fist (may exchange for):" hidden="false" collective="false" import="true" defaultSelectionEntryId="5192-1dc1-6b22-02f7">
               <constraints>
@@ -69654,6 +69820,72 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
                   </costs>
                 </selectionEntry>
               </selectionEntries>
+              <entryLinks>
+                <entryLink id="2426-e534-08f3-dc98" name="Achea Force Sword" hidden="true" collective="false" import="true" targetId="3cf4-3b3b-2188-6bd4" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1aa0-2253-2e13-1ce3" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="5e25-167a-a28c-8e1b" name="Achea Force Axe" hidden="true" collective="false" import="true" targetId="d27f-9247-2c27-4450" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="586a-6871-c268-4797" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="8e80-3e1a-7593-d24b" name="Achea Force Maul" hidden="true" collective="false" import="true" targetId="126d-534d-dcb0-e931" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6a57-487d-cd2f-d859" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="fa5e-2df2-7f37-46b6" name="Achea Force Stave" hidden="true" collective="false" import="true" targetId="5366-0273-de1d-040f" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine Command Squad may take an Achea force weapon (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1b99-0959-14a4-6734" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="8b60-e8c6-c677-c63b" name="Disruption Fist (may exchange for):" hidden="false" collective="false" import="true" defaultSelectionEntryId="d39c-d7df-462c-a3a8">
               <constraints>
@@ -70028,6 +70260,13 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
           </constraints>
           <profiles>
             <profile id="b18d-c5f5-61cd-20c0" name="Saturnine Praetor" publicationId="0e13-a8cc-ba93-d4dc" page="5" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <modifiers>
+                <modifier type="append" field="ddd7-6f5c-a939-b69e" value="(Psyker)">
+                  <conditions>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Heavy)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">5</characteristic>
@@ -70341,6 +70580,72 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
                   </costs>
                 </selectionEntry>
               </selectionEntries>
+              <entryLinks>
+                <entryLink id="b698-2dfd-cb28-8599" name="Achea Force Sword" hidden="true" collective="false" import="true" targetId="3cf4-3b3b-2188-6bd4" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a8d2-726d-250c-c75d" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="a380-635a-ecef-4730" name="Achea Force Axe" hidden="true" collective="false" import="true" targetId="d27f-9247-2c27-4450" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6e8e-5120-4797-16d5" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="a0c5-bbfa-e87a-ce2a" name="Achea Force Maul" hidden="true" collective="false" import="true" targetId="126d-534d-dcb0-e931" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9e1e-a02c-c2eb-d21f" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="c31a-6887-3273-d23c" name="Achea Force Stave" hidden="true" collective="false" import="true" targetId="5366-0273-de1d-040f" type="selectionEntry">
+                  <comment>Thousand Sons: Saturnine characters may take an Achea force weapon like other Praetors/Centurions (Evan's ruling 2026-12-16)</comment>
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f4c-d8a2-a110-1c25" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="62a4-f7ac-18b2-ce51" name="Disruption Fist (may exchange for):" hidden="false" collective="false" import="true" defaultSelectionEntryId="bd43-1b3f-9759-84e7">
               <constraints>
@@ -70624,6 +70929,33 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
+            <selectionEntryGroup id="6c21-599e-302e-fa0c" name="0) Legion-specific Upgrades" hidden="false" collective="false" import="true">
+              <comment>Thousand Sons psychic options, same as the Legion Praetor/Centurion (Evan's ruling 2026-12-16)</comment>
+              <entryLinks>
+                <entryLink id="9331-1994-0738-3565" name="Prosperine Arcana:" hidden="true" collective="false" import="true" targetId="e6a0-3ea2-f7ca-411f" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="88a3-eb5e-2521-bfef" name="Cult Arcana Discipline" hidden="true" collective="false" import="true" targetId="d25a-f9ee-4a45-916e" type="selectionEntry"/>
+                <entryLink id="4b29-97d6-f913-fb5b" name="Psychic Disciplines" hidden="true" collective="false" import="true" targetId="d632-a8aa-19f1-8e72" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="d25a-f9ee-4a45-916e" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
           </selectionEntryGroups>
           <entryLinks>
             <entryLink id="1cc0-1e4b-b92a-cb8b" name="Thermal Diffraction Field" hidden="false" collective="false" import="true" targetId="d09b-3bbb-cbe4-7333" type="selectionEntry">
@@ -70690,6 +71022,13 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
           </constraints>
           <profiles>
             <profile id="bc75-2c62-db96-9f56" name="Saturnine Sergeant" publicationId="0e13-a8cc-ba93-d4dc" page="7" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <modifiers>
+                <modifier type="append" field="ddd7-6f5c-a939-b69e" value="(Psyker)">
+                  <conditions>
+                    <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Character)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">5</characteristic>
@@ -71317,6 +71656,20 @@ A model with the Infantry Unit Type that selects a Legion Scimitar jetbike as an
                   </costs>
                 </selectionEntry>
               </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="c727-3e11-3326-c8f1" name="0) Legion-specific Upgrades" hidden="false" collective="false" import="true">
+              <comment>Thousand Sons: Saturnine Sergeant takes a Minor Arcana (Evan's ruling 2026-12-16)</comment>
+              <entryLinks>
+                <entryLink id="17bc-722d-6631-9c0f" name="Prosperine Arcana:" hidden="true" collective="false" import="true" targetId="e6a0-3ea2-f7ca-411f" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition type="equalTo" value="1" field="selections" scope="force" childId="21c3-2f28-7820-e51a" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
           <entryLinks>
